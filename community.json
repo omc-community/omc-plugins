@@ -17,6 +17,38 @@
         "Evaluation",
         "OMC"
       ]
+    },
+    {
+      "id": "omc-stepcode-oauth",
+      "name": "OMC StepCode OAuth",
+      "description": "Brings StepCode client credentials and Step Plan quota into CLIProxyAPI with mainland and overseas OAuth, Anthropic Messages execution, Step Explore gifted access, and usage reporting.",
+      "author": "Neriah-Ado",
+      "version": "0.2.1",
+      "repository": "https://github.com/Neriah-Ado/omc-stepcode-oauth",
+      "logo": "https://raw.githubusercontent.com/Neriah-Ado/omc-stepcode-oauth/main/assets/logo.png",
+      "homepage": "https://github.com/Neriah-Ado/omc-stepcode-oauth",
+      "license": "MIT",
+      "tags": [
+        "Provider",
+        "OAuth",
+        "Quota",
+        "StepCode",
+        "OMC"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "将 StepCode 客户端登录态和套餐额度接入 CLIProxyAPI，支持国内/海外 OAuth、Anthropic Messages 执行、Step Explore 赠送体验和额度查询。"
+        },
+        "zh-Hant": {
+          "description": "將 StepCode 用戶端登入態與套餐額度接入 CLIProxyAPI，支援國內/海外 OAuth、Anthropic Messages 執行、Step Explore 贈送體驗與額度查詢。"
+        },
+        "ms": {
+          "description": "Membawa kelayakan dan kuota pelan StepCode ke CLIProxyAPI dengan OAuth tempatan dan luar negara, pelaksanaan Anthropic Messages, akses hadiah Step Explore, dan laporan penggunaan."
+        }
+      },
+      "install": {
+        "type": "github-release"
+      }
     }
   ]
 }
