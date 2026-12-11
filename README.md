@@ -68,6 +68,7 @@ https://raw.githubusercontent.com/omc-community/omc-plugins/main/community.json
 | Plugin ID | Name | Description | Author | Repository |
 | --- | --- | --- | --- | --- |
 | `omcpa-codex-candy-eval` | **降智测试** | Model performance evaluation plugin (candy reasoning, model fingerprints, and pelican rendering). | Yorick-Ryu / haowang02 | [Yorick-Ryu/cpa-plugin-codex-candy-eval](https://github.com/Yorick-Ryu/cpa-plugin-codex-candy-eval) |
+| `omc-factory-oauth` | **OMC Factory OAuth** | Factory API key and WorkOS OAuth sign-in, OpenAI-compatible chat, Standard/Core pool scheduling and normalized quota for Oh-My-CPA and CLIProxyAPI. | ye4241 | [ye4241/omc-factory-oauth](https://github.com/ye4241/omc-factory-oauth) |
 
 ### 3. Aggregated Source (`registry.json`)
 

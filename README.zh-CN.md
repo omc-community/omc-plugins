@@ -67,6 +67,7 @@ https://raw.githubusercontent.com/omc-community/omc-plugins/main/community.json
 | 标识 (ID) | 名称 | 描述 | 作者 | 仓库地址 |
 | --- | --- | --- | --- | --- |
 | `omcpa-codex-candy-eval` | **降智测试** | 糖果推理题、模型指纹与鹈鹕绘图测试，支持批量评测与历史记录。 | Yorick-Ryu / haowang02 | [Yorick-Ryu/cpa-plugin-codex-candy-eval](https://github.com/Yorick-Ryu/cpa-plugin-codex-candy-eval) |
+| `omc-factory-oauth` | **OMC Factory OAuth** | 为 Oh-My-CPA 与 CLIProxyAPI 提供 Factory API Key 和 WorkOS OAuth 登录、OpenAI 兼容对话、Standard/Core 分池调度及标准化额度展示。 | ye4241 | [ye4241/omc-factory-oauth](https://github.com/ye4241/omc-factory-oauth) |
 
 ### 3. 聚合总源 (`registry.json`)
 
