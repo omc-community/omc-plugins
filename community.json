@@ -53,9 +53,9 @@
     {
       "id": "omc-qwenwork-alias-router",
       "name": "OMC QwenWork Alias Router",
-      "description": "Publishes client-prefixed QwenWork model aliases and routes them directly to the existing QwenWork OAuth provider through CPA model routing.",
+      "description": "Publishes stable aliases routed to an existing QwenWork OAuth provider; that provider must be installed and configured first.",
       "author": "Neriah-Ado",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "repository": "https://github.com/Neriah-Ado/omc-qwenwork-alias-router",
       "logo": "https://raw.githubusercontent.com/Neriah-Ado/omc-qwenwork-alias-router/main/assets/logo.png",
       "homepage": "https://github.com/Neriah-Ado/omc-qwenwork-alias-router",
@@ -68,17 +68,69 @@
       ],
       "locales": {
         "zh-CN": {
-          "description": "为 QwenWork 模型生成带客户端前缀的稳定别名，并通过 CPA 模型路由直接转发到现有 QwenWork OAuth provider。"
+          "description": "为 QwenWork 模型生成稳定别名并路由到现有 QwenWork OAuth provider；必须先安装并配置该 provider。"
         },
         "zh-Hant": {
-          "description": "為 QwenWork 模型產生帶用戶端前綴的穩定別名，並透過 CPA 模型路由直接轉送到現有 QwenWork OAuth provider。"
+          "description": "為 QwenWork 模型產生穩定別名並路由到現有 QwenWork OAuth provider；必須先安裝並設定該 provider。"
         },
         "ms": {
-          "description": "Menerbitkan alias model QwenWork dengan awalan klien dan menghala terus ke provider QwenWork OAuth sedia ada melalui penalaan model CPA."
+          "description": "Menerbitkan alias stabil yang dialihkan ke provider QwenWork OAuth sedia ada; provider tersebut mesti dipasang dan dikonfigurasi terlebih dahulu."
         }
       },
       "install": {
         "type": "github-release"
+      }
+    },
+    {
+      "id": "omc-suzune",
+      "name": "铃音",
+      "description": "Manage WorkBuddy accounts, credit packages, usage analytics, check-ins, growth tasks, and pet travel inside Oh My CPA.",
+      "author": "CLANNAD-Q",
+      "version": "0.1.2",
+      "repository": "https://github.com/CLANNAD-Q/omc-suzune",
+      "logo": "https://raw.githubusercontent.com/CLANNAD-Q/omc-suzune/main/web/mark.svg",
+      "homepage": "https://github.com/CLANNAD-Q/omc-suzune",
+      "license": "MIT",
+      "tags": [
+        "Management",
+        "WorkBuddy",
+        "Account",
+        "Credits",
+        "Usage",
+        "Check-in",
+        "Growth",
+        "OMC"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "在 Oh My CPA 中管理 WorkBuddy 账号池、积分包、官方用量、签到、成长任务与猫猫旅行。"
+        }
+      },
+      "install": {
+        "type": "github-release"
+      }
+    },
+    {
+      "id": "cpa-headroom",
+      "name": "CPA Headroom",
+      "description": "Compress eligible request text once with a separate Headroom service, reuse it across matching Combo Access fallbacks, and view savings in the Headroom dashboard.",
+      "author": "Kazim Shah",
+      "repository": "https://github.com/kazimshah39/cpa-headroom",
+      "homepage": "https://github.com/kazimshah39/cpa-headroom",
+      "license": "MIT",
+      "tags": [
+        "Interceptor",
+        "Compression",
+        "Statistics"
+      ],
+      "install": {
+        "type": "github-release"
+      },
+      "version": "0.1.8",
+      "locales": {
+        "zh-CN": {
+          "description": "使用独立的 Headroom 服务压缩符合条件的请求文本，在匹配的 Combo Access 回退中复用压缩结果，并通过 Headroom 看板查看节省量。"
+        }
       }
     },
     {
