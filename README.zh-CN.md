@@ -67,6 +67,7 @@ https://raw.githubusercontent.com/omc-community/omc-plugins/main/community.json
 | 标识 (ID) | 名称 | 描述 | 作者 | 仓库地址 |
 | --- | --- | --- | --- | --- |
 | `omcpa-codex-candy-eval` | **降智测试** | 糖果推理题、模型指纹与鹈鹕绘图测试，支持批量评测与历史记录。 | Yorick-Ryu / haowang02 | [Yorick-Ryu/cpa-plugin-codex-candy-eval](https://github.com/Yorick-Ryu/cpa-plugin-codex-candy-eval) |
+| `omc-qwenwork-oauth` | **OMC QwenWork OAuth** | 专为 Oh-My-CPA 适配，兼容 CLIProxyAPI 的原生千问办公（QwenWork）提供商插件，支持 PKCE OAuth 设备码登录、凭证文件导入、OpenAI 兼容对话执行与标准化额度展示。 | ye4241 | [ye4241/omc-qwenwork-oauth](https://github.com/ye4241/omc-qwenwork-oauth) |
 
 ### 3. 聚合总源 (`registry.json`)
 
