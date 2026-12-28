@@ -192,6 +192,30 @@
       "install": {
         "type": "github-release"
       }
+    },
+    {
+      "id": "omc-pace",
+      "name": "Pace",
+      "description": "Compare remaining quota with time until reset for each provider and account in Oh My CPA.",
+      "locales": {
+        "zh-CN": {
+          "description": "在 Oh My CPA 中按服务商和账户查看剩余额度及重置倒计时，判断用量是否超前。"
+        }
+      },
+      "author": "idjo",
+      "logo": "https://raw.githubusercontent.com/idjoo/omc-pace/main/docs/images/logo.svg",
+      "repository": "https://github.com/idjoo/omc-pace",
+      "homepage": "https://git.idjo.cc/idjo/omc-pace",
+      "license": "MIT",
+      "tags": [
+        "Management",
+        "Quota",
+        "OMC"
+      ],
+      "install": {
+        "type": "github-release"
+      },
+      "version": "0.1.0"
     }
   ]
 }
